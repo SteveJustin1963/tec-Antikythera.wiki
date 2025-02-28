@@ -1,4 +1,5 @@
-# Meet **Archimopolus of Thaumakyron** - an ancient Greek polymath and astronomer who supposedly lived in the remote island of Thaumakyron during the 2nd century BCE. 
+# Meet **Archimopolus of Thaumakyron** 
+- an ancient Greek polymath and astronomer who supposedly lived in the remote island of Thaumakyron during the 2nd century BCE. 
 
 ![image](https://github.com/user-attachments/assets/04acdb7e-7bfe-4b90-b957-138b4ccc88e8)
 
